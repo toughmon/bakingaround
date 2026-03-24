@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* ========================================
+   The Hearth — Custom Theme (Tailwind v4)
+   ======================================== */
+
+@theme {
+  /* Primary */
+  --color-primary: #703e0e;
+  --color-primary-container: #8d5524;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #ffd7bb;
+  --color-primary-fixed: #ffdcc3;
+  --color-primary-fixed-dim: #ffb77f;
+
+  /* Secondary */
+  --color-secondary: #745b20;
+  --color-secondary-container: #ffdb94;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #795f24;
+  --color-secondary-fixed: #ffdf9f;
+  --color-secondary-fixed-dim: #e4c27d;
+
+  /* Tertiary */
+  --color-tertiary: #554931;
+  --color-tertiary-container: #6e6147;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #efddbd;
+  --color-tertiary-fixed: #f3e0c0;
+  --color-tertiary-fixed-dim: #d6c4a5;
+  --color-on-tertiary-fixed: #231a06;
+  --color-on-tertiary-fixed-variant: #51452d;
+
+  /* Surface */
+  --color-surface: #fff8ef;
+  --color-surface-dim: #e1d9cb;
+  --color-surface-bright: #fff8ef;
+  --color-surface-tint: #885120;
+  --color-surface-variant: #e9e2d3;
+  --color-surface-container: #f5edde;
+  --color-surface-container-low: #fbf3e4;
+  --color-surface-container-high: #efe7d9;
+  --color-surface-container-highest: #e9e2d3;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1e1b13;
+  --color-on-surface-variant: #52443a;
+
+  /* Outline */
+  --color-outline: #847469;
+  --color-outline-variant: #d7c3b6;
+
+  /* Error */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Inverse */
+  --color-inverse-surface: #343026;
+  --color-inverse-on-surface: #f8f0e1;
+  --color-inverse-primary: #ffb77f;
+
+  /* Background */
+  --color-background: #fff8ef;
+  --color-on-background: #1e1b13;
+
+  /* Fonts */
+  --font-headline: 'Noto Serif', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing */
+  --spacing-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --spacing-safe-top: env(safe-area-inset-top, 0px);
+}
+
+/* ─── Global Styles ─── */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif,
+.font-headline {
+  font-family: var(--font-headline);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+}
