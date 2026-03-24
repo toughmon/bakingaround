@@ -64,9 +64,13 @@ function MainLayout() {
       </nav>
 
       {/* FAB */}
-      <button className="fixed bottom-24 right-5 bg-primary text-on-primary w-14 h-14 rounded-full shadow-2xl flex items-center justify-center active:scale-95 transition-transform z-50">
+      <Link
+        to="/create"
+        className="fixed bottom-24 right-5 bg-primary text-on-primary w-14 h-14 rounded-full shadow-2xl flex items-center justify-center active:scale-95 transition-transform z-50 text-white"
+        aria-label="New Creation"
+      >
         <span className="material-symbols-outlined text-3xl">add</span>
-      </button>
+      </Link>
     </div>
   );
 }
